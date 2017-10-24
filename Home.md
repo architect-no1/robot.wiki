@@ -8,6 +8,7 @@
   * Web Server를 Robot에서 돌렸을 때도 CPU 점유율 16% 수준으로 여유로운 수준
 * MQTT Pub/Sub 확인 완료 (10/23, 1 hour, 박종민) : Robot -> Web Page & Web Page -> Robot 
   * MQTT Broker는 Mosquitto 사용. WebSocket 지원을 위해 별도 package 설치
+* Maze start/end 바닥 인식 테스트 중 (10/23, 2hour, 송형)
 ***
 
 ### Development TO-DO
