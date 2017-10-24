@@ -1,14 +1,14 @@
 ## Command Protocol
 > { "command" : "COMMAND", "param" : "PARAM" }
 
-**{command}**
+**COMMAND :**
 * E : Go Forward
 * D : Go Backward
 * A : Go Left
 * D : Go Right
 * T : Turn (제자리에서)
 
-**{parameter}**
+**PARAM : **
 * Distance : 0~1.0 (1칸은 교차점부터 다음 교차점까지의 거리)
 * Angle : -1.0~1.0 (1은 1 Radian을 의미함 = 180도)
 
