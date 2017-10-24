@@ -4,6 +4,9 @@
 
 ### Development Done
 **Week #1**
+* Line Tracer Sample 코드 동작 확인 (10/19, 박종민/송형)
+
+**Week #2**
 * Web Streaming 확인 완료 (10/23, 1 hour, 박종민) : Camera -> Web Server -> Web Page
   * Web Server를 Robot에서 돌렸을 때도 CPU 점유율 16% 수준으로 여유로운 수준
 * MQTT Pub/Sub 확인 완료 (10/23, 1 hour, 박종민) : Robot -> Web Page & Web Page -> Robot 
@@ -12,7 +15,7 @@
 ***
 
 ### Development TO-DO
-**Week #1**
+**Week #2**
 * Robot SW에서 처리된 영상을 Web으로 Streaming 확인 필요 (~10/27, 박종민)
 * 간단한 Web UI 구현 (~10/27, 박종민)
 * Robot S/W와 Command 정의 (~10/27, 박종민)
