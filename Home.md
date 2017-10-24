@@ -5,7 +5,9 @@
 ### Development Done
 **Week #1**
 * Web Streaming 확인 완료 (10/23, 1 hour, 박종민) : Camera -> Web Server -> Web Page
+  * Web Server를 Robot에서 돌렸을 때도 CPU 점유율 16% 수준으로 여유로운 수준
 * MQTT Pub/Sub 확인 완료 (10/23, 1 hour, 박종민) : Robot -> Web Page & Web Page -> Robot 
+  * MQTT Broker는 Mosquitto 사용. WebSocket 지원을 위해 별도 package 설치
 ***
 
 ### Development TO-DO
@@ -14,4 +16,5 @@
 * 간단한 Web UI 구현 (~10/27, 박종민)
 * Robot S/W와 Command 정의 (~10/27, 박종민)
 * Web에 Log 출력 (~10/27, 박종민)
+* MQTT Disconnet를 검출해내는 시간 측정 필요 (~10/29, 박종민)
 
