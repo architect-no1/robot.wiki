@@ -4,7 +4,7 @@
 
 ### Development Done
 **Week #1**
-* Line Tracer Sample 코드 동작 확인 (10/19, 박종민/송형)
+* Line Tracer Sample 코드 동작 확인 (10/19, 2 hour, 박종민/송형)
 
 **Week #2**
 * Web Streaming 확인 완료 (10/23, 1 hour, 박종민) : Camera -> Web Server -> Web Page
