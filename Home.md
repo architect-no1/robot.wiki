@@ -21,4 +21,5 @@
 * Robot S/W와 Command 정의 (~10/27, 박종민)
 * Web에 Log 출력 (~10/27, 박종민)
 * MQTT Disconnet를 검출해내는 시간 측정 필요 (~10/29, 박종민)
-
+* 좌회전/우회전 알고리즘 검증 - FindLineInImageAndComputeOffset 에서 offset은 무엇인가?
+* HSV 색상 확인하는 테스트 앱 작성
