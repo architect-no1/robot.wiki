@@ -4,9 +4,11 @@
 
 ### Development Done
 **Week #1**
+> Goal : 개발환경 구축
 * Line Tracer Sample 코드 동작 확인 (10/19, 2 hour, 박종민/송형)
 
 **Week #2**
+> Goal : Manual 동작이 가능한 Robot/UI 개발
 * Web Streaming 확인 완료 (10/23, 1 hour, 박종민) : Camera -> Web Server -> Web Page
   * Web Server를 Robot에서 돌렸을 때도 CPU 점유율 16% 수준으로 여유로운 수준
 * MQTT Pub/Sub 확인 완료 (10/23, 1 hour, 박종민) : Robot -> Web Page & Web Page -> Robot 
