@@ -1,15 +1,16 @@
 ## Protocol Rule
-> 모든 Protocol은 JSON으로 포멧으로 통일하여 전달함
+* 모든 Protocol은 JSON으로 포멧으로 통일하여 전달함
+* 모든 key / value는 case sensitive
 
 ## Command Protocol
 > { "command" : "COMMAND", "param" : "PARAM" }
 
 **COMMAND :**
-* W : Go Forward
-* S : Go Backward
-* A : Go Left
-* D : Go Right
-* T : Turn (제자리에서)
+* forward : Go Forward
+* backward : Go Backward
+* left : Go Left
+* right : Go Right
+* turn : Turn (제자리에서)
 
 **PARAM :**
 * Distance : 0~1.0 (1칸은 교차점부터 다음 교차점까지의 거리)
