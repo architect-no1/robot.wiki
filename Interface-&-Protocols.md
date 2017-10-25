@@ -21,7 +21,7 @@
 * { "command" : "T", "param" : "0.5" } : 제자리에서 오른쪽으로 90도 회전
 
 ## Status Protocol
-> { "sensor" : "SENSOR_NAME", "param" : "PARAM" }
+> { "status" : [ { "sensor" : "SENSOR_NAME", "param" : "PARAM" }, ... ] }
 
 **Example**
 * { "sensor" : "distance", "param" : "0.5" } : distance sensor의 값이 0.5임을 의미
