@@ -27,4 +27,15 @@
 * { "sensor" : "distance", "param" : "0.5" } : distance sensor의 값이 0.5임을 의미
 
 ## Map Data Protocol
+![](https://user-images.githubusercontent.com/32930680/32019119-279f74b4-b99a-11e7-8037-6957ca4b3c40.png)
+
+* width, height는 현재까지 발견한 map 의 size만 명시
+* 'o' : black line
+* 'x' : wall
+* '.' : empty
+* 'r' : red dot
+* 's_' : wall with sign + directiton (w, s, a, d) : Ex) sw - 벽 북쪽 방향에 sign 
+
+
+
 
