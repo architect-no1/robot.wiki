@@ -18,6 +18,7 @@
 * 로봇 미로 이동 manual mode prototyping - 전진, 좌회전, 우회전, 180도회전 (10/25, 4시간, 송형, 전형신)
 * 통신 Protocol 정리 (10/25, 1 hour, 박종민)
   * https://github.com/architect-no1/robot/wiki/Interface-&-Protocols
+* RecvImageUDP.java 에 fps, 마우스 위치 색상정보 rgb, hsv, grayscale 추가 (10/26, 2시간, 김회선, 송형)
 ***
 
 **Week #3**
@@ -44,4 +45,3 @@
 
 ### Optional
 * 좌회전/우회전 알고리즘 개선
-* HSV 색상 확인하는 테스트 앱 작성
