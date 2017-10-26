@@ -15,9 +15,20 @@
   * MQTT Broker는 Mosquitto 사용. WebSocket 지원을 위해 별도 package 설치
 * Maze start/end 바닥 인식 테스트 중 (10/23, 2hour, 송형)
 * 로봇 미로 이동 manual mode prototyping - 전진, 좌회전, 우회전, 180도회전 (10/25, 4시간, 송형, 전형신)
-* 통신 Protocol 정리 (10/23, 1시간, 박종민)
+* 통신 Protocol 정리 (10/23, 1 hour, 박종민)
   * https://github.com/architect-no1/robot/wiki/Interface-&-Protocols
 ***
+
+**Week #3**
+> Goal : Autonomous 동작, Remote Map/Stream 표시 UI 완성
+
+**Week #4**
+> Goal : Autonomous 동작 완성, Connection Loss 처리
+
+**Week #5**
+> Goal : 성능 개선, Demo
+
+
 
 ### Development TO-DO
 **Week #2**
