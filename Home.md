@@ -14,8 +14,9 @@
 * MQTT Pub/Sub 확인 완료 (10/23, 1 hour, 박종민) : Robot -> Web Page & Web Page -> Robot 
   * MQTT Broker는 Mosquitto 사용. WebSocket 지원을 위해 별도 package 설치
 * Maze start/end 바닥 인식 테스트 중 (10/23, 2hour, 송형)
+* Web 이미지에서 Color Reader Feasibility 확인 (10/24, 1 hour, 박종민)
 * 로봇 미로 이동 manual mode prototyping - 전진, 좌회전, 우회전, 180도회전 (10/25, 4시간, 송형, 전형신)
-* 통신 Protocol 정리 (10/23, 1 hour, 박종민)
+* 통신 Protocol 정리 (10/25, 1 hour, 박종민)
   * https://github.com/architect-no1/robot/wiki/Interface-&-Protocols
 ***
 
