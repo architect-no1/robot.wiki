@@ -14,6 +14,7 @@
 * MQTT Pub/Sub 확인 완료 (10/23, 1 hour, 박종민) : Robot -> Web Page & Web Page -> Robot 
   * MQTT Broker는 Mosquitto 사용. WebSocket 지원을 위해 별도 package 설치
 * Maze start/end 바닥 인식 테스트 중 (10/23, 2hour, 송형)
+* 로봇 미로 이동 manual mode prototyping - 전진, 좌회전, 우회전, 180도회전 (10/25, 4시간, 송형, 전형신)
 ***
 
 ### Development TO-DO
@@ -23,5 +24,8 @@
 * Robot S/W와 Command 정의 (~10/27, 박종민)
 * Web에 Log 출력 (~10/27, 박종민)
 * MQTT Disconnet를 검출해내는 시간 측정 필요 (~10/29, 박종민)
-* 좌회전/우회전 알고리즘 검증 - FindLineInImageAndComputeOffset 에서 offset은 무엇인가?
+* 로봇이 지도에서 빨간점 확인 + 표지판 인식 구현
+
+### Optional
+* 좌회전/우회전 알고리즘 개선
 * HSV 색상 확인하는 테스트 앱 작성
