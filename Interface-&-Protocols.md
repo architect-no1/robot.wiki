@@ -35,6 +35,7 @@
 * '.' : empty
 * 'r' : red dot
 * 's_' : wall with sign + directiton (w, s, a, d) : Ex) sw - 벽 북쪽 방향에 sign 
+* '*' : robot !!
 
 
 
