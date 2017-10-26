@@ -21,13 +21,15 @@
 
 **Week #3**
 > Goal : Autonomous 동작, Remote Map/Stream 표시 UI 완성
+***
 
 **Week #4**
 > Goal : Autonomous 동작 완성, Connection Loss 처리
+***
 
 **Week #5**
 > Goal : 성능 개선, Demo
-
+***
 
 
 ### Development TO-DO
