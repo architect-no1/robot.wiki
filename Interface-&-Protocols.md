@@ -33,9 +33,9 @@
 * 'o' : black line
 * 'x' : wall
 * '.' : empty
-* 'r' : red dot
+* 'd' : red dot
 * 's_' : wall with sign + directiton (w, s, a, d) : Ex) sw - 벽 북쪽 방향에 sign 
-* '*' : robot !!
+* 'r_' : robot + direction (w, s, a, d) : Ex) rs - 남쪽 방향을 보고 있는 로봇
 
 
 
