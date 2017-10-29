@@ -19,6 +19,8 @@
 * 통신 Protocol 정리 (10/25, 1 hour, 박종민)
   * https://github.com/architect-no1/robot/wiki/Interface-&-Protocols
 * RecvImageUDP.java 에 fps, 마우스 위치 색상정보 rgb, hsv, grayscale 추가 (10/26, 2시간, 김회선, 송형)
+* 빨간점 찾았다고 가정하고 정면/좌/우 sign 찾는 동작 추가 (10/28, 4시간, 전형신, 송형)
+* 프로토타입 코드 정리, stdin에서 json으로 forward, left, right 추가 (10/28, 3시간, 송형)
 ***
 
 **Week #3**
