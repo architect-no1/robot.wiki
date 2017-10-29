@@ -17,8 +17,8 @@ UI must contains :
 * Default Window Size : ??
 
 ## TO-DO
-1. Sketch-Up UI : 1 hour
-2. Base HTML : 1 hour
+1. ~~Sketch-Up UI~~ : 1 hour
+2. ~~Base HTML~~ : 1 hour
 3. Manual Mode Control : 1 hour
 4. Status Panel : 1 hour
 5. Notification Panel : 1 hour
