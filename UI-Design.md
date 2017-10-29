@@ -18,13 +18,14 @@ UI must contains :
 
 ## TO-DO
 1. Sketch-Up UI : 1 hour
-2. Manual Mode Control : 1 hour
-3. Status Panel : 1 hour
-4. Notification Panel : 1 hour
-5. Map : 3 hour
-6. Log : 1 hour
-7. Robot Mock-up : 2 hour
-8. Video Stream : 4 hour
+2. Base HTML : 1 hour
+3. Manual Mode Control : 1 hour
+4. Status Panel : 1 hour
+5. Notification Panel : 1 hour
+6. Map : 3 hour
+7. Log : 1 hour
+8. Robot Mock-up : 2 hour
+9. Video Stream : 4 hour
 
 ## Done
 * UI Sketch-Up
