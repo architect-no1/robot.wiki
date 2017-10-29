@@ -22,7 +22,7 @@
 * 빨간점 찾았다고 가정하고 정면/좌/우 sign 찾는 동작 추가 (10/28, 4시간, 전형신, 송형)
 * 프로토타입 코드 정리, stdin에서 json으로 forward, left, right 추가 (10/28, 3시간, 송형)
 * 로봇이 이동, 벽, sign 인식한것을 이용해 지도 저장 및 출력 (10/29, 2시간, 전형신, 송형)
-* UI Sketch-Up & Base HTML 작성 완료 (10/29, 2 hour, 박종민)
+* UI Sketch-Up & Base HTML 작성 완료 + Web Hosting Server 구축 완료 (10/29, 2 hour, 박종민)
   * https://d1fir6z9uqh6lq.cloudfront.net/
 ***
 
