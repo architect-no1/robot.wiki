@@ -26,4 +26,6 @@ UI must contains :
 7. Robot Mock-up : 2 hour
 8. Video Stream : 4 hour
 
-
+## Done
+* UI Sketch-Up
+* ![](https://user-images.githubusercontent.com/32930680/32146764-1289b4ec-bcb3-11e7-83ad-67c49e1f5e79.png)
