@@ -17,15 +17,19 @@ UI must contains :
 * Default Window Size : ??
 
 ## TO-DO
-1. ~~Sketch-Up UI~~ : 1 hour
-2. ~~Base HTML~~ : 1 hour
-3. ~~Manual Mode Control~~ : 1 hour
-4. ~~Status Panel~~ : 0.5 hour
-5. ~~Notification Panel~~ : 0.5 hour
-6. Map : 3 hour
-7. ~~Log~~ : 0.5 hour
-8. Robot Mock-up : 2 hour
-9. Video Stream : 4 hour
+* UI 
+  1. ~~Sketch-Up UI~~ : 1 hour
+  2. ~~Base HTML~~ : 1 hour
+  3. ~~Manual Mode Control~~ : 1 hour
+  4. ~~Status Panel~~ : 0.5 hour
+  5. ~~Notification Panel~~ : 0.5 hour
+  6. Map : 3 hour
+  7. ~~Log~~ : 0.5 hour
+  8. Robot Mock-up : 2 hour
+  9. Video Stream : 4 hour
+* UI Handler
+  1. ~~Log~~ : 1 hour
+
 
 ## Done
 * UI Sketch-Up
