@@ -23,7 +23,8 @@
 * 프로토타입 코드 정리, stdin에서 json으로 forward, left, right 추가 (10/28, 3시간, 송형)
 * 로봇이 이동, 벽, sign 인식한것을 이용해 지도 저장 및 출력 (10/29, 2시간, 전형신, 송형)
 * UI Sketch-Up & Base HTML 작성 완료 + Web Hosting Server 구축 완료 (10/29, 2 hour, 박종민)
-  * https://d1fir6z9uqh6lq.cloudfront.net/
+* Web UI Page 구현 (10/29, 4 hour, 박종민)
+  * Test Site : https://d1fir6z9uqh6lq.cloudfront.net/
 ***
 
 **Week #3**
@@ -42,7 +43,6 @@
 ### Development TO-DO
 **Week #2**
 * Robot SW에서 처리된 영상을 Web으로 Streaming 확인 필요 (~10/27, 박종민)
-* 간단한 Web UI 구현 (~10/27, 박종민)
 * Robot S/W와 Command 정의 (~10/27, 박종민)
 * Web에 Log 출력 (~10/27, 박종민)
 * MQTT Disconnet를 검출해내는 시간 측정 필요 (~10/29, 박종민)
