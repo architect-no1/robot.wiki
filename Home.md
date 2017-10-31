@@ -25,6 +25,9 @@
 * UI Sketch-Up & Base HTML 작성 완료 + Web Hosting Server 구축 완료 (10/29, 2 hour, 박종민)
 * Web UI Page 구현 (10/29, 4 hour, 박종민)
   * Test Site : https://d1fir6z9uqh6lq.cloudfront.net/
+* 프로토타입 uturn, 빨간점일때 check 추가. (10/29, 2시간, 송형)
+* Sensor 코드 분리, 센서값 업데이트 스레드 분리. 프로토타입에 포함 안됨 (10/30, 2시간, 송형)
+* 프로토타입 정지중일때도 카메라 업데이트 (10/30, 1시간, 송형)
 ***
 
 **Week #3**
