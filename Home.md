@@ -36,6 +36,8 @@
 * Web Manual Mode 연동 (forward, left, right) (10/30, 2시간, 박종민)
 * MJPEG 스트리밍 확인 중 (10/31, 4시간, 박종민)
 * Robot에서 처리된 영상을 웹 UI로 전송 연동 개발 (11/1, 5시간 박종민)
+* 센서 업데이트 프로토타입에 적용 (11/01, 1시간, 송형)
+* 11/03 발표용 UI-Robot Manual mode 촬영 (11/01, 1시간, 박종민, 송형)
 
 **Week #4**
 > Goal : Autonomous 동작 완성, Connection Loss 처리
