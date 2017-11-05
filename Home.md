@@ -38,6 +38,8 @@
 * Robot에서 처리된 영상을 웹 UI로 전송 연동 개발 (11/1, 5시간 박종민)
 * 센서 업데이트 프로토타입에 적용 (11/01, 1시간, 송형)
 * 11/03 발표용 UI-Robot Manual mode 촬영 (11/01, 1시간, 박종민, 송형)
+* CMake로 빌드체계 변경, Behavior 구조 적용, mainloop tick 단위 적용, pause/resume 구현 (11/4, 5시간, 송형)
+* 로봇 바퀴 속도 테스트 (11/5, 1시간, 송형)
 
 **Week #4**
 > Goal : Autonomous 동작 완성, Connection Loss 처리
@@ -60,4 +62,4 @@
 
 ### Optional
 * 좌회전/우회전 알고리즘 개선
-* 로봇 빌드 몇초 걸리는데 숫자 고치는데도 재빌드가 필요함. Config 추가?
+* Config 추가?
