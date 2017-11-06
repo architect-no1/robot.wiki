@@ -21,7 +21,7 @@
 * RESPONSE : ack forward . x . x o x . - . 
 
 ## Map Data Protocol
-![](https://user-images.githubusercontent.com/32930680/32019119-279f74b4-b99a-11e7-8037-6957ca4b3c40.png)
+![](https://user-images.githubusercontent.com/32930680/32447163-3c8a81e6-c2d9-11e7-8f87-4a95c9c7816d.png)
 
 * width, height는 현재까지 발견한 map 의 size만 명시
 * 'o' : black line
