@@ -36,3 +36,6 @@
 * 's' : start square center (칸의 가운데만 표시하면 됨. ex) x x x x s x x x x )
 * 'e' : end square center (칸의 가운데만 표시하면 됨)
 * '-' : unknown (아직 뭔지 모르는 칸 ex) 로봇의 뒷면 or 아직 발견하지 못한 곳)
+
+## Autonomous Sequence Diagram
+![](https://user-images.githubusercontent.com/32930680/32423755-6384e1e6-c276-11e7-9ef9-0e92e731d9ae.png)
