@@ -40,6 +40,7 @@
 * 11/03 발표용 UI-Robot Manual mode 촬영 (11/01, 1시간, 박종민, 송형)
 * CMake로 빌드체계 변경, Behavior 구조 적용, mainloop tick 단위 적용, pause/resume 구현 (11/4, 5시간, 송형)
 * 로봇 바퀴 속도 테스트 (11/5, 1시간, 송형)
+* 웹 UI에서 Map Draw 모듈 개발 (11/5, 5시간, 박종민)
 
 **Week #4**
 > Goal : Autonomous 동작 완성, Connection Loss 처리
@@ -51,11 +52,8 @@
 
 
 ### Development TO-DO
-**Week #2**
-* Robot SW에서 처리된 영상을 Web으로 Streaming 확인 필요 (~10/27, 박종민)
-* Robot S/W와 Command 정의 (~10/27, 박종민)
-* Web에 Log 출력 (~10/27, 박종민)
-* MQTT Disconnet를 검출해내는 시간 측정 필요 (~10/29, 박종민)
+* MQTT Disconnet를 검출해내는 시간 측정 필요 
+* Robot Emulator 개발
 * 표지판 인식 수치 조정
 * 로봇이 지도에서 start,end바닥 인식
 * 로봇에 센서 추가
