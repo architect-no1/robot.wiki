@@ -40,4 +40,5 @@
 * '-' : unknown (아직 뭔지 모르는 칸 ex) 로봇의 뒷면 or 아직 발견하지 못한 곳)
 
 ## Autonomous Sequence Diagram
-![](https://user-images.githubusercontent.com/32930680/32423755-6384e1e6-c276-11e7-9ef9-0e92e731d9ae.png)
+![](https://user-images.githubusercontent.com/32930680/32466199-1c336f3a-c314-11e7-9f47-a483e081681a.png)
+![](https://user-images.githubusercontent.com/32930680/32466221-331f7ca2-c314-11e7-9982-f7126525ad27.png)
