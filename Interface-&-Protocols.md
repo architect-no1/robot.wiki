@@ -34,7 +34,7 @@
 * 'x' : wall
 * '.' : empty
 * 'd' : red dot
-* 's__' : wall with sign + directiton (w, s, a, d) + sign index: Ex) sw1 - 벽 북쪽 방향에 sign이 Ball
+* 'd__' : wall with sign + directiton (w, s, a, d) + sign index: Ex) sw1 - 벽 북쪽 방향에 sign이 Ball
    ![](https://user-images.githubusercontent.com/32930680/32420696-63e96d74-c25c-11e7-910c-3db2efdb2d51.png)
 * 'r_' : robot + direction (w, s, a, d) : Ex) rs - 남쪽 방향을 보고 있는 로봇
 * 's' : start square center (칸의 가운데만 표시하면 됨. ex) x x x x s x x x x )
