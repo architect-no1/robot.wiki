@@ -35,8 +35,8 @@
 * 'r_' : robot + direction (w, s, a, d) : Ex) rs - 남쪽 방향을 보고 있는 로봇
 * 's' : start square center (칸의 가운데만 표시하면 됨. ex) x x x x s x x x x )
 * 'e' : end square center (칸의 가운데만 표시하면 됨)
-  : 's' 와 'e'는 red dot과 robot의 위치와 같이 표현될 가능성도 있기 때문에 무조건 마지막에 붙인다.
-  : Ex) 'rwe' : Goal 지점에서 북쪽을 바라보는 로봇
+  * 's' 와 'e'는 red dot과 robot의 위치와 같이 표현될 가능성도 있기 때문에 무조건 마지막에 붙인다.
+  * Ex) 'rwe' : Goal 지점에서 북쪽을 바라보는 로봇
 * '-' : unknown (아직 뭔지 모르는 칸 ex) 로봇의 뒷면 or 아직 발견하지 못한 곳)
 
 ## Autonomous Sequence Diagram
