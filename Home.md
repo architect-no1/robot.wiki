@@ -6,6 +6,7 @@
 **Week #1**
 > Goal : 개발환경 구축
 * Line Tracer Sample 코드 동작 확인 (10/19, 2 hour, 박종민/송형)
+***
 
 **Week #2**
 > Goal : Manual 동작이 가능한 Robot/UI 개발
@@ -41,12 +42,12 @@
 * CMake로 빌드체계 변경, Behavior 구조 적용, mainloop tick 단위 적용, pause/resume 구현 (11/4, 5시간, 송형)
 * 로봇 바퀴 속도 테스트 (11/5, 1시간, 송형)
 * 웹 UI에서 Map Draw 모듈 개발 (11/5, 5시간, 박종민)
+***
 
 **Week #4**
 > Goal : Autonomous 동작 완성, Connection Loss 처리
 * Robot Emulator 개발 (11/7, 4시간, 박종민)
 * Path -> Map 개발 for Algorithm 모듈 (11/7, 2시간, 박종민)
-
 ***
 
 **Week #5**
