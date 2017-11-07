@@ -44,6 +44,9 @@
 
 **Week #4**
 > Goal : Autonomous 동작 완성, Connection Loss 처리
+* Robot Emulator 개발 (11/7, 4시간, 박종민)
+* Path -> Map 개발 for Algorithm 모듈 (11/7, 2시간, 박종민)
+
 ***
 
 **Week #5**
@@ -53,7 +56,6 @@
 
 ### Development TO-DO
 * MQTT Disconnet를 검출해내는 시간 측정 필요 
-* Robot Emulator 개발
 * 표지판 인식 수치 조정
 * 로봇이 지도에서 start,end바닥 인식
 * 로봇에 센서 추가
