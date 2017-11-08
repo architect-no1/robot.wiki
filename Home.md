@@ -48,6 +48,9 @@
 > Goal : Autonomous 동작 완성, Connection Loss 처리
 * Robot Emulator 개발 (11/7, 4시간, 박종민)
 * Path -> Map 개발 for Algorithm 모듈 (11/7, 2시간, 박종민)
+* 강의실에서 start/end 인식 확인. 움직임에 추가 필요 (11/6, 1시간, 송형)
+* 강의실에서 checkSign 개선 중 (11/6~11/7, 4시간, 송형)
+* Robot EventHandler 추가 (11/7, 1시간, 송형)
 ***
 
 **Week #5**
@@ -58,8 +61,7 @@
 ### Development TO-DO
 * MQTT Disconnet를 검출해내는 시간 측정 필요 
 * 표지판 인식 수치 조정
-* 로봇이 지도에서 start,end바닥 인식
-* 로봇에 센서 추가
+* 표지판 이미지 파일 위치 설정 필요
 
 ### Optional
 * 좌회전/우회전 알고리즘 개선
